@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T03:10:51.104Z",
+  "generatedAt": "2026-12-07T03:48:57.268Z",
   "owner": "sargas79",
   "systems": [
     {
@@ -212,6 +212,20 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14.370"
+      }
+    },
+    {
+      "kind": "module",
+      "id": "sargas-cosmere-automations",
+      "name": "Sargas Cosmere Automations",
+      "repo": "https://github.com/sargas79/sargas-cosmere-automations",
+      "manifest": "https://github.com/sargas79/sargas-cosmere-automations/releases/latest/download/module.json",
+      "version": "0.1.0",
+      "summary": "Automates Stormlight rules for the Cosmere RPG system: conditions, stances, Recover, and then talents and surges, path by path.",
+      "compatibility": {
+        "minimum": "13.346",
+        "verified": "13.351",
+        "maximum": "13"
       }
     },
     {
