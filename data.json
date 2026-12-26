@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:51:57.035Z",
+  "generatedAt": "2026-12-26T19:41:07.956Z",
   "owner": "sargas79",
   "systems": [
     {
@@ -123,11 +123,11 @@
     },
     {
       "kind": "module",
-      "id": "victory-counter",
+      "id": "sargas-victory-counter",
       "name": "Sargas Victory Counter",
       "repo": "https://github.com/sargas79/sargas-victory-counter",
       "manifest": "https://github.com/sargas79/sargas-victory-counter/releases/latest/download/module.json",
-      "version": "2.4.0",
+      "version": "3.0.0",
       "summary": "Shared, always-visible progress and threshold tracks for any game system (Foundry v14).",
       "compatibility": {
         "minimum": "14",
