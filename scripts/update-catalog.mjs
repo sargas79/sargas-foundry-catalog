@@ -102,6 +102,7 @@ async function fetchEntry(kind, entry) {
     releasedAt: await releaseDate(entry),
     summary: entry.summary ?? firstSentence(data.description),
     compatibility: data.compatibility ?? null,
+    systems: (data.relationships?.systems ?? []).map((s) => s.id),
   };
 }
 

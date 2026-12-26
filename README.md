@@ -21,6 +21,11 @@ manifest URL, one-line description and latest released version.
   to raise the GitHub API rate limit (the workflow does this).
 - `index.html` renders `data.json`. Entries whose latest release is at most 14
   days old get an "Updated" banner; change `RECENT_DAYS` there to adjust it.
+- `art/<module id>.webp` is the cover on each card (640 x 538). A module without
+  one shows `art/default.webp`. `art/hero.webp` is the header painting.
+- Each card is labeled with the first game system in its manifest. A new game works
+  without changes; add it to `GAMES` and the `data-game` colors in `index.html`
+  to give it a proper name and color.
 - The `pages.yml` workflow refreshes `data.json` on every push to `main`,
   on an hourly schedule, and on demand, then deploys the site to GitHub Pages.
 
