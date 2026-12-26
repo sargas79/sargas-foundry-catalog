@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:55:27.766Z",
+  "generatedAt": "2026-12-26T21:03:58.272Z",
   "owner": "sargas79",
   "systems": [
     {
@@ -14,7 +14,8 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14.367"
-      }
+      },
+      "systems": []
     }
   ],
   "modules": [
@@ -30,7 +31,10 @@
       "compatibility": {
         "minimum": "14.366",
         "verified": "14.366"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -44,7 +48,8 @@
       "compatibility": {
         "minimum": "14.366",
         "verified": "14.366"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -58,7 +63,10 @@
       "compatibility": {
         "minimum": "14",
         "maximum": "14"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -72,7 +80,8 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14.367"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -86,7 +95,8 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -100,7 +110,8 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -114,7 +125,10 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14.368"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -128,7 +142,10 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -142,7 +159,8 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14.366"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -156,7 +174,8 @@
       "compatibility": {
         "minimum": "13",
         "verified": "14.366"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -170,7 +189,10 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14.367"
-      }
+      },
+      "systems": [
+        "gworld"
+      ]
     },
     {
       "kind": "module",
@@ -184,7 +206,8 @@
       "compatibility": {
         "minimum": "11",
         "verified": "14"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -199,7 +222,10 @@
         "minimum": "13.346",
         "verified": "13.351",
         "maximum": "13"
-      }
+      },
+      "systems": [
+        "cosmere-rpg"
+      ]
     },
     {
       "kind": "module",
@@ -214,7 +240,10 @@
         "minimum": "14",
         "verified": "14.368",
         "maximum": "14"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -228,7 +257,10 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14.370"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -243,7 +275,10 @@
         "minimum": "13.346",
         "verified": "13.351",
         "maximum": "13"
-      }
+      },
+      "systems": [
+        "cosmere-rpg"
+      ]
     },
     {
       "kind": "module",
@@ -257,7 +292,10 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -271,7 +309,10 @@
       "compatibility": {
         "minimum": "14",
         "verified": "14"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -286,7 +327,10 @@
         "minimum": "14.361",
         "verified": "14",
         "maximum": "14"
-      }
+      },
+      "systems": [
+        "pf2e"
+      ]
     },
     {
       "kind": "module",
@@ -300,7 +344,8 @@
       "compatibility": {
         "minimum": "14.370",
         "verified": "14.370"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -315,7 +360,8 @@
         "minimum": "14.361",
         "verified": "14.370",
         "maximum": "14"
-      }
+      },
+      "systems": []
     },
     {
       "kind": "module",
@@ -330,7 +376,10 @@
         "minimum": "14.361",
         "verified": "14.370",
         "maximum": "14"
-      }
+      },
+      "systems": [
+        "sf2e"
+      ]
     }
   ]
 }
