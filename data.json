@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:41:07.956Z",
+  "generatedAt": "2026-12-26T19:55:27.766Z",
   "owner": "sargas79",
   "systems": [
     {
@@ -9,6 +9,7 @@
       "repo": "https://github.com/sargas79/GWorldVTT",
       "manifest": "https://github.com/sargas79/GWorldVTT/releases/latest/download/system.json",
       "version": "1.73.0",
+      "releasedAt": "2026-10-13T21:11:07Z",
       "summary": "A GURPS 4th Edition game system implementing the Basic Set rules for Foundry VTT v14.",
       "compatibility": {
         "minimum": "14",
@@ -24,6 +25,7 @@
       "repo": "https://github.com/sargas79/sargas-time-bomb",
       "manifest": "https://github.com/sargas79/sargas-time-bomb/releases/latest/download/module.json",
       "version": "1.4.0",
+      "releasedAt": "2026-10-06T18:33:06Z",
       "summary": "Adventure clocks for Pathfinder 2e: progress, countdowns, threats, factions, corruption, alarms, projects and weather fronts.",
       "compatibility": {
         "minimum": "14.366",
@@ -37,6 +39,7 @@
       "repo": "https://github.com/sargas79/sargas-through-the-ages",
       "manifest": "https://github.com/sargas79/sargas-through-the-ages/releases/latest/download/module.json",
       "version": "3.4.3",
+      "releasedAt": "2026-11-15T23:05:43Z",
       "summary": "A GM-managed custom world calendar with campaign notes and an expandable timeline of Ages and events.",
       "compatibility": {
         "minimum": "14.366",
@@ -50,6 +53,7 @@
       "repo": "https://github.com/sargas79/sargas-encounter-builder",
       "manifest": "https://github.com/sargas79/sargas-encounter-builder/releases/latest/download/module.json",
       "version": "0.5.0",
+      "releasedAt": "2026-11-07T13:56:21Z",
       "summary": "A Pathfinder 2e GM workspace for party profiles, XP budgets, creature browsing and balanced encounter generation.",
       "compatibility": {
         "minimum": "14",
@@ -63,6 +67,7 @@
       "repo": "https://github.com/sargas79/sargas-investigation-board",
       "manifest": "https://github.com/sargas79/sargas-investigation-board/releases/latest/download/module.json",
       "version": "1.5.1",
+      "releasedAt": "2026-10-25T01:27:37Z",
       "summary": "A collaborative pinboard where players pin clues and string them together to work cases as a party.",
       "compatibility": {
         "minimum": "14",
@@ -76,6 +81,7 @@
       "repo": "https://github.com/sargas79/sargas-dice-set",
       "manifest": "https://github.com/sargas79/sargas-dice-set/releases/latest/download/module.json",
       "version": "0.5.0",
+      "releasedAt": "2026-09-30T16:00:53Z",
       "summary": "Animated 3D dice for every roll in hand-designed Sargas, Oracle, Spiral Set and Classic styles.",
       "compatibility": {
         "minimum": "14",
@@ -89,6 +95,7 @@
       "repo": "https://github.com/sargas79/sargas-visual-automation",
       "manifest": "https://github.com/sargas79/sargas-visual-automation/releases/latest/download/module.json",
       "version": "0.7.1",
+      "releasedAt": "2026-12-20T22:04:33Z",
       "summary": "Plays and automates JB2A animations directly, without Sequencer or Automated Animations.",
       "compatibility": {
         "minimum": "14",
@@ -102,6 +109,7 @@
       "repo": "https://github.com/sargas79/sargas-wondrous-spellbook",
       "manifest": "https://github.com/sargas79/sargas-wondrous-spellbook/releases/latest/download/module.json",
       "version": "2.0.1",
+      "releasedAt": "2026-10-09T16:07:30Z",
       "summary": "A spellbook creator and slot-fill tool for the Pathfinder Second Edition system.",
       "compatibility": {
         "minimum": "14",
@@ -115,6 +123,7 @@
       "repo": "https://github.com/sargas79/sargas-compendium-manager",
       "manifest": "https://github.com/sargas79/sargas-compendium-manager/releases/latest/download/module.json",
       "version": "2.1.1",
+      "releasedAt": "2026-11-22T21:54:06Z",
       "summary": "Shares one compendium library between two Pathfinder 2e worlds on the same Foundry installation.",
       "compatibility": {
         "minimum": "14",
@@ -128,6 +137,7 @@
       "repo": "https://github.com/sargas79/sargas-victory-counter",
       "manifest": "https://github.com/sargas79/sargas-victory-counter/releases/latest/download/module.json",
       "version": "3.0.0",
+      "releasedAt": "2026-12-26T19:16:59Z",
       "summary": "Shared, always-visible progress and threshold tracks for any game system (Foundry v14).",
       "compatibility": {
         "minimum": "14",
@@ -141,6 +151,7 @@
       "repo": "https://github.com/sargas79/sargas-victory-counter-v13",
       "manifest": "https://github.com/sargas79/sargas-victory-counter-v13/releases/latest/download/module.json",
       "version": "2.3.0",
+      "releasedAt": "2026-09-14T18:20:53Z",
       "summary": "The Foundry v13 build of Victory Counter: shared progress and threshold tracks for any game system.",
       "compatibility": {
         "minimum": "13",
@@ -154,6 +165,7 @@
       "repo": "https://github.com/sargas79/sargas-gurps-compendium-content",
       "manifest": "https://github.com/sargas79/sargas-gurps-compendium-content/releases/latest/download/module.json",
       "version": "0.23.0",
+      "releasedAt": "2026-09-29T12:12:23Z",
       "summary": "GURPS books' text and statistics overlaid onto the GWorld system's compendia, for one table whose members own the books.",
       "compatibility": {
         "minimum": "14",
@@ -167,6 +179,7 @@
       "repo": "https://github.com/sargas79/sargas-SoundFxLibrary",
       "manifest": "https://github.com/sargas79/sargas-SoundFxLibrary/releases/latest/download/module.json",
       "version": "1.1.0",
+      "releasedAt": "2026-10-05T02:34:01Z",
       "summary": "A library of sound effects for soundboards, forked from CDeenen's Material Foundry original and maintained for Foundry v13/v14.",
       "compatibility": {
         "minimum": "11",
@@ -180,6 +193,7 @@
       "repo": "https://github.com/sargas79/sargas-cosmere-infusion",
       "manifest": "https://github.com/sargas79/sargas-cosmere-infusion/releases/latest/download/module.json",
       "version": "0.4.0",
+      "releasedAt": "2026-10-16T16:38:13Z",
       "summary": "Tracks Radiant infusions for the Cosmere RPG system: Investiture infused into objects, characters or yourself by surges, drained each round, topped up, reclaimed and ended.",
       "compatibility": {
         "minimum": "13.346",
@@ -194,6 +208,7 @@
       "repo": "https://github.com/sargas79/sargas-mythic-powers",
       "manifest": "https://github.com/sargas79/sargas-mythic-powers/releases/latest/download/module.json",
       "version": "0.3.0",
+      "releasedAt": "2026-11-08T15:01:07Z",
       "summary": "Pathfinder Second Edition mythic power, granted by the GM one character at a time.",
       "compatibility": {
         "minimum": "14",
@@ -208,6 +223,7 @@
       "repo": "https://github.com/sargas79/sargas-afixer",
       "manifest": "https://github.com/sargas79/sargas-afixer/releases/latest/download/module.json",
       "version": "0.1.0",
+      "releasedAt": "2026-11-23T02:10:27Z",
       "summary": "Affix spellhearts to armor and weapons in Pathfinder 2e.",
       "compatibility": {
         "minimum": "14",
@@ -221,6 +237,7 @@
       "repo": "https://github.com/sargas79/sargas-cosmere-automations",
       "manifest": "https://github.com/sargas79/sargas-cosmere-automations/releases/latest/download/module.json",
       "version": "0.1.0",
+      "releasedAt": "2026-12-06T23:37:47Z",
       "summary": "Automates Stormlight rules for the Cosmere RPG system: conditions, stances, Recover, and then talents and surges, path by path.",
       "compatibility": {
         "minimum": "13.346",
@@ -235,6 +252,7 @@
       "repo": "https://github.com/sargas79/sargas-pf2-creature-images",
       "manifest": "https://github.com/sargas79/sargas-pf2-creature-images/releases/latest/download/module.json",
       "version": "0.3.1",
+      "releasedAt": "2026-11-14T03:37:15Z",
       "summary": "Replaces default PF2e creature portraits and tokens with Demiplane Nexus art stored locally in this module.",
       "compatibility": {
         "minimum": "14",
@@ -248,6 +266,7 @@
       "repo": "https://github.com/sargas79/sargas-pf2e-formidable-forms",
       "manifest": "https://github.com/sargas79/sargas-pf2e-formidable-forms/releases/latest/download/module.json",
       "version": "0.1.0",
+      "releasedAt": "2026-11-15T03:26:16Z",
       "summary": "Pick a battle form when the spell is cast.",
       "compatibility": {
         "minimum": "14",
@@ -261,6 +280,7 @@
       "repo": "https://github.com/sargas79/sargas-PF2E-gmscreen",
       "manifest": "https://github.com/sargas79/sargas-PF2E-gmscreen/releases/latest/download/module.json",
       "version": "0.1.3",
+      "releasedAt": "2026-11-13T15:36:08Z",
       "summary": "An interactive GM screen for Pathfinder 2e Remaster: rules reference, live party overview, and treasure & loot tools.",
       "compatibility": {
         "minimum": "14.361",
@@ -275,6 +295,7 @@
       "repo": "https://github.com/sargas79/sargas-soundtrack",
       "manifest": "https://github.com/sargas79/sargas-soundtrack/releases/latest/download/module.json",
       "version": "0.1.2",
+      "releasedAt": "2026-11-25T01:35:38Z",
       "summary": "Streams the GM's live music into every player's Foundry music channel.",
       "compatibility": {
         "minimum": "14.370",
@@ -288,6 +309,7 @@
       "repo": "https://github.com/sargas79/sargas-trapzors",
       "manifest": "https://github.com/sargas79/sargas-trapzors/releases/latest/download/module.json",
       "version": "0.4.2",
+      "releasedAt": "2026-11-22T18:50:02Z",
       "summary": "Region-based traps for Foundry VTT v14: movement triggers, GM-confirmed effects and optional detection.",
       "compatibility": {
         "minimum": "14.361",
@@ -302,6 +324,7 @@
       "repo": "https://github.com/sargas79/sargas-starfinder-spellchip",
       "manifest": "https://github.com/sargas79/sargas-starfinder-spellchip/releases/latest/download/module.json",
       "version": "0.1.0",
+      "releasedAt": "2026-11-12T23:30:26Z",
       "summary": "Working spell chips for the Starfinder Second Edition system: create them from spells, install them in a comm unit or computer, cast once per day and overclock for a second use.",
       "compatibility": {
         "minimum": "14.361",
