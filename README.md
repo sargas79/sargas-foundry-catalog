@@ -17,11 +17,12 @@ manifest URL, one-line description and latest released version.
   array to hide it.
 - `scripts/update-catalog.mjs` fetches the latest released manifest of every
   repository (`releases/latest/download/module.json` or `system.json`) and
-  writes `data.json`. Set `GITHUB_TOKEN` to raise the GitHub API rate limit
-  (the workflow does this).
-- `index.html` renders `data.json`.
+  writes `data.json`, including each latest release's date. Set `GITHUB_TOKEN`
+  to raise the GitHub API rate limit (the workflow does this).
+- `index.html` renders `data.json`. Entries whose latest release is at most 14
+  days old get an "Updated" banner; change `RECENT_DAYS` there to adjust it.
 - The `pages.yml` workflow refreshes `data.json` on every push to `main`,
-  once a day, and on demand, then deploys the site to GitHub Pages.
+  on an hourly schedule, and on demand, then deploys the site to GitHub Pages.
 
 ## Publishing
 

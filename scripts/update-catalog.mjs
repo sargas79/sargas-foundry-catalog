@@ -37,12 +37,17 @@ async function listRepos() {
   return repos;
 }
 
-// Returns { kind, manifestFile } if the repo's latest release ships a Foundry manifest.
+async function latestRelease(repo) {
+  return (await api(`https://api.github.com/repos/${config.owner}/${repo}/releases/latest`))?.data ?? null;
+}
+
+// Returns { kind, manifestFile, releasedAt } if the repo's latest release ships a Foundry manifest.
 async function detectManifest(repo) {
-  const release = await api(`https://api.github.com/repos/${config.owner}/${repo}/releases/latest`);
-  const assets = new Set((release?.data.assets ?? []).map((a) => a.name));
-  if (assets.has("system.json")) return { kind: "system", manifestFile: "system.json" };
-  if (assets.has("module.json")) return { kind: "module", manifestFile: "module.json" };
+  const release = await latestRelease(repo);
+  const assets = new Set((release?.assets ?? []).map((a) => a.name));
+  const releasedAt = release?.published_at ?? null;
+  if (assets.has("system.json")) return { kind: "system", manifestFile: "system.json", releasedAt };
+  if (assets.has("module.json")) return { kind: "module", manifestFile: "module.json", releasedAt };
   return null;
 }
 
@@ -65,6 +70,17 @@ async function discover() {
   return found.filter(Boolean);
 }
 
+// Discovered entries already carry the date; listed ones look it up.
+async function releaseDate(entry) {
+  if (entry.releasedAt !== undefined) return entry.releasedAt;
+  try {
+    return (await latestRelease(entry.repo))?.published_at ?? null;
+  } catch (err) {
+    console.warn(`[${entry.repo}] ${err.message}`);
+    return null;
+  }
+}
+
 async function fetchEntry(kind, entry) {
   const repoUrl = `https://github.com/${config.owner}/${entry.repo}`;
   const manifest = `${repoUrl}/releases/latest/download/${entry.manifestFile}`;
@@ -83,6 +99,7 @@ async function fetchEntry(kind, entry) {
     repo: repoUrl,
     manifest,
     version: data.version ?? null,
+    releasedAt: await releaseDate(entry),
     summary: entry.summary ?? firstSentence(data.description),
     compatibility: data.compatibility ?? null,
   };
